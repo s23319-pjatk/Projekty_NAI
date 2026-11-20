@@ -8,3 +8,5 @@ Repozytorium z projektami realizowanymi na zajęciach NAI (Narzędzia Sztucznej 
 ## Spis zadań
 
 01 Gra Gomoku z AI (Minmax + alpha-beta)
+02 Klimatyzacja z logiką rozmytą
+03 Silnik rekomendacji filmów
