@@ -1,0 +1,3 @@
+# Silnik rekomendaci nie wymaga zewnetrznych bibliotek.
+# openpyxl jest potrzebny tylko do skryptu przygotuj_dane.py (konwersja Excel -> JSON).
+openpyxl
