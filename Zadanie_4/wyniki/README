@@ -1,0 +1,34 @@
+Zadanie 4: Drzewo decyzyjne i SVM w klasyfikacji
+
+uczymy drzewo decyzyjne i maszynę wektorów nośnych (SVM) na dwóch zbiorach danych.
+Porównujemy ich jakość (accuracy, precysion, recall, F1, ROG-AUG, macierz pomyłek) oraz badamy wpływ jąder SVM
+(linear, poly, rbf, sigmod) i ich parametrów.
+
+Dane pobierają się automatycznie przy pierwszym uruchomieniu i zapisują w dane/.
+
+Przygotowanie danych:
+ - Prima: zero w kolumnach Glucose, BloodPressure, SkinThickness, Instulin i BMI oznacza
+ brak pomiaru, więc zamieniamy je na braki i uzupełniamy medianą (liczoną tylko na danych reningowych,
+ wewnątrz potoku).
+ - Inosphere: plik nie ma nagłówka (cechy nazywamy f01-f34, klasa 'b' = 0, 'g' = 1).
+ Pierwsza cecha jest binarna, a druga we wszystkich wierszach równa 0, co nie szkodzi uczeniu.
+  - Dla SVM cechy są standaryzowane(SVM jest wrażliwy na skalę, drzewa nie).
+
+
+Pliki
+
+klasyfikacja.py - cały eksperyment: wizualizacje, drzewo, SVM, jądra, metryki, przykłady.
+zbiory.py - wczytywanie i czyszczenie zbiorów (z linkami do danych)
+wywolanie.py - klasyfikacja własnej obserwacji zapisanymi modelami
+PODSUMOWANIE_JADER.md - podsumowanie wpływu jąder i parametrow (generowane z wyników)
+wyniki/ - wykresy PNG, tabele CSV, metryki i przykładowe wywołania (TXT)
+modele/ - nauczone modele (pickle) uzywane przez wywolanie.py
+
+Instalacka i uruchomienie
+
+cd Zadanie_4
+pip install -r requirements.txt
+python klasyfikacja.py                     # oba zbiory (kilkanaście sekund)
+python klasyfikacja.py --zbior pima        # tylko jeden zbiór
+python klasyfikacja.py --zbior inosphere
+python klasyfikacja.py --pokaz             # dodatkowo pokaż wykresy w oknach

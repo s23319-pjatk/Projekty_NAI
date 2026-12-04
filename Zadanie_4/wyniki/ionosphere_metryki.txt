@@ -1,0 +1,105 @@
+Zbiór: Ionosphere
+Źródło: https://archive.ics.uci.edu/ml/datasets/ionosphere
+Trening: 263, test: 88 próbek
+
+========================================================================
+DRZEWO DECYZYJNE (kryterium=entropy, max_depth=3)
+========================================================================
+
+[TRENING] accuracy=0.916  precision=0.925  recall=0.947  F1=0.936  ROC-AUC=0.963
+              precision    recall  f1-score   support
+
+     zła (b)       0.90      0.86      0.88        94
+   dobra (g)       0.92      0.95      0.94       169
+
+    accuracy                           0.92       263
+   macro avg       0.91      0.90      0.91       263
+weighted avg       0.92      0.92      0.92       263
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[ 81  13]
+ [  9 160]]
+
+[TEST] accuracy=0.886  precision=0.897  recall=0.929  F1=0.912  ROC-AUC=0.922
+              precision    recall  f1-score   support
+
+     zła (b)       0.87      0.81      0.84        32
+   dobra (g)       0.90      0.93      0.91        56
+
+    accuracy                           0.89        88
+   macro avg       0.88      0.87      0.88        88
+weighted avg       0.89      0.89      0.89        88
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[26  6]
+ [ 4 52]]
+
+Ważność cech w drzewie:
+f05    0.501
+f27    0.365
+f03    0.084
+f21    0.050
+f01    0.000
+f22    0.000
+f23    0.000
+f24    0.000
+f25    0.000
+f26    0.000
+f28    0.000
+f19    0.000
+f29    0.000
+f30    0.000
+f31    0.000
+f32    0.000
+f33    0.000
+f20    0.000
+f18    0.000
+f02    0.000
+f17    0.000
+f16    0.000
+f15    0.000
+f14    0.000
+f13    0.000
+f12    0.000
+f11    0.000
+f10    0.000
+f09    0.000
+f08    0.000
+f07    0.000
+f06    0.000
+f04    0.000
+f34    0.000
+
+Dla porównania drzewo bez ograniczenia głębokości (gini, głębokość 9): dokładność trening 1.000, test 0.875.
+
+========================================================================
+SVM (rbf, C=1, gamma=0.1)
+========================================================================
+
+[TRENING] accuracy=0.989  precision=0.988  recall=0.994  F1=0.991  ROC-AUC=1.000
+              precision    recall  f1-score   support
+
+     zła (b)       0.99      0.98      0.98        94
+   dobra (g)       0.99      0.99      0.99       169
+
+    accuracy                           0.99       263
+   macro avg       0.99      0.99      0.99       263
+weighted avg       0.99      0.99      0.99       263
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[ 92   2]
+ [  1 168]]
+
+[TEST] accuracy=0.909  precision=0.929  recall=0.929  F1=0.929  ROC-AUC=0.956
+              precision    recall  f1-score   support
+
+     zła (b)       0.88      0.88      0.88        32
+   dobra (g)       0.93      0.93      0.93        56
+
+    accuracy                           0.91        88
+   macro avg       0.90      0.90      0.90        88
+weighted avg       0.91      0.91      0.91        88
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[28  4]
+ [ 4 52]]

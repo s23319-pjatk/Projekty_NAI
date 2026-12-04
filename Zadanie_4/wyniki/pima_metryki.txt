@@ -1,0 +1,79 @@
+Zbiór: Pima Indians Diabetes
+Źródło: https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.csv
+Trening: 576, test: 192 próbek
+
+========================================================================
+DRZEWO DECYZYJNE (kryterium=gini, max_depth=5)
+========================================================================
+
+[TRENING] accuracy=0.847  precision=0.751  recall=0.841  F1=0.793  ROC-AUC=0.914
+               precision    recall  f1-score   support
+
+brak cukrzycy       0.91      0.85      0.88       375
+     cukrzyca       0.75      0.84      0.79       201
+
+     accuracy                           0.85       576
+    macro avg       0.83      0.85      0.84       576
+ weighted avg       0.85      0.85      0.85       576
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[319  56]
+ [ 32 169]]
+
+[TEST] accuracy=0.750  precision=0.646  recall=0.627  F1=0.636  ROC-AUC=0.743
+               precision    recall  f1-score   support
+
+brak cukrzycy       0.80      0.82      0.81       125
+     cukrzyca       0.65      0.63      0.64        67
+
+     accuracy                           0.75       192
+    macro avg       0.72      0.72      0.72       192
+ weighted avg       0.75      0.75      0.75       192
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[102  23]
+ [ 25  42]]
+
+Ważność cech w drzewie:
+Glucose                     0.533
+BMI                         0.179
+Age                         0.105
+Pregnancies                 0.063
+DiabetesPedigreeFunction    0.055
+Insulin                     0.034
+BloodPressure               0.022
+SkinThickness               0.010
+
+Dla porównania drzewo bez ograniczenia głębokości (gini, głębokość 14): dokładność trening 1.000, test 0.688.
+
+========================================================================
+SVM (linear, C=1)
+========================================================================
+
+[TRENING] accuracy=0.788  precision=0.762  recall=0.572  F1=0.653  ROC-AUC=0.849
+               precision    recall  f1-score   support
+
+brak cukrzycy       0.80      0.90      0.85       375
+     cukrzyca       0.76      0.57      0.65       201
+
+     accuracy                           0.79       576
+    macro avg       0.78      0.74      0.75       576
+ weighted avg       0.79      0.79      0.78       576
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[339  36]
+ [ 86 115]]
+
+[TEST] accuracy=0.714  precision=0.615  recall=0.478  F1=0.538  ROC-AUC=0.822
+               precision    recall  f1-score   support
+
+brak cukrzycy       0.75      0.84      0.79       125
+     cukrzyca       0.62      0.48      0.54        67
+
+     accuracy                           0.71       192
+    macro avg       0.68      0.66      0.67       192
+ weighted avg       0.70      0.71      0.70       192
+
+Macierz pomyłek (wiersze: prawdziwa klasa, kolumny: przewidziana):
+[[105  20]
+ [ 35  32]]

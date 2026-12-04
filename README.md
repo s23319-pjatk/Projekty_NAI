@@ -12,3 +12,5 @@ Repozytorium z projektami realizowanymi na zajęciach NAI (Narzędzia Sztucznej 
 02 Klimatyzacja z logiką rozmytą
 
 03 Silnik rekomendacji filmów
+
+04 Drzewko decyzyjne i SVM w klasyfikacji

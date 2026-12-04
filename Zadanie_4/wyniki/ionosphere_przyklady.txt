@@ -1,0 +1,16 @@
+Przykładowe wywołania klasyfikatorów (Ionosphere):
+
+Przykład 1: typowe złe odbicie (mediana klasy 'b')
+  wejście: f01=1, f02=0, f03=0.377, f04=0, f05=0, f06=0, f07=0.007185, f08=0, ... (+26 cech)
+  Drzewo decyzyjne: zła (b) (P(dobra (g)) = 0.00)
+  SVM (rbf, C=1, gamma=0.1, skalibrowane prawdopodobieństwa): zła (b) (P(dobra (g)) = 0.10)
+
+Przykład 2: typowe dobre odbicie (mediana klasy 'g')
+  wejście: f01=1, f02=0, f03=0.9055, f04=0.04974, f05=0.8609, f06=0.05031, f07=0.8159, f08=0.06874, ... (+26 cech)
+  Drzewo decyzyjne: dobra (g) (P(dobra (g)) = 0.98)
+  SVM (rbf, C=1, gamma=0.1, skalibrowane prawdopodobieństwa): dobra (g) (P(dobra (g)) = 1.00)
+
+Przykład 3: mediana całego zbioru (przypadek graniczny)
+  wejście: f01=1, f02=0, f03=0.8711, f04=0.01631, f05=0.8092, f06=0.0228, f07=0.7287, f08=0.01471, ... (+26 cech)
+  Drzewo decyzyjne: dobra (g) (P(dobra (g)) = 0.98)
+  SVM (rbf, C=1, gamma=0.1, skalibrowane prawdopodobieństwa): dobra (g) (P(dobra (g)) = 1.00)

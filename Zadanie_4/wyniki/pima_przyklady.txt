@@ -1,0 +1,16 @@
+Przykładowe wywołania klasyfikatorów (Pima Indians Diabetes):
+
+Przykład 1: młoda osoba, niska glukoza, prawidłowe BMI
+  wejście: Pregnancies=1, Glucose=90, BloodPressure=70, SkinThickness=25, Insulin=80, BMI=24, DiabetesPedigreeFunction=0.25, Age=23
+  Drzewo decyzyjne: brak cukrzycy (P(cukrzyca) = 0.03)
+  SVM (linear, C=1, skalibrowane prawdopodobieństwa): brak cukrzycy (P(cukrzyca) = 0.04)
+
+Przykład 2: osoba w średnim wieku, glukoza na granicy normy
+  wejście: Pregnancies=4, Glucose=125, BloodPressure=78, SkinThickness=30, Insulin=120, BMI=31.5, DiabetesPedigreeFunction=0.45, Age=38
+  Drzewo decyzyjne: cukrzyca (P(cukrzyca) = 0.63)
+  SVM (linear, C=1, skalibrowane prawdopodobieństwa): brak cukrzycy (P(cukrzyca) = 0.30)
+
+Przykład 3: starsza osoba, wysoka glukoza i BMI
+  wejście: Pregnancies=7, Glucose=170, BloodPressure=84, SkinThickness=35, Insulin=220, BMI=38, DiabetesPedigreeFunction=0.9, Age=52
+  Drzewo decyzyjne: cukrzyca (P(cukrzyca) = 0.90)
+  SVM (linear, C=1, skalibrowane prawdopodobieństwa): cukrzyca (P(cukrzyca) = 0.88)
