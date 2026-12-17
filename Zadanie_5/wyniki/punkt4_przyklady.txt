@@ -1,0 +1,10 @@
+Przykładowe wywołania sieci na losowych oknach testowych (2,56 s pomiarów z telefonu):
+
+1. prawdziwa aktywność: chodzenie      | sieć: chodzenie      (pewność 0.96) OK
+2. prawdziwa aktywność: leżenie        | sieć: leżenie        (pewność 0.77) OK
+3. prawdziwa aktywność: stanie         | sieć: stanie         (pewność 0.87) OK
+4. prawdziwa aktywność: siedzenie      | sieć: stanie         (pewność 0.64) BŁĄD
+5. prawdziwa aktywność: leżenie        | sieć: leżenie        (pewność 0.96) OK
+6. prawdziwa aktywność: stanie         | sieć: stanie         (pewność 0.94) OK
+7. prawdziwa aktywność: siedzenie      | sieć: siedzenie      (pewność 0.75) OK
+8. prawdziwa aktywność: leżenie        | sieć: leżenie        (pewność 0.90) OK

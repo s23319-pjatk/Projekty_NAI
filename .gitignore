@@ -218,3 +218,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyCharm i macOS
+.idea/
+.DS_Store
+
+# Zadanie 3: ankieta z pełnymi imionami i nazwiskami
+Zadanie_3/tabela_oceny.xlsx
+
+# Zadanie 5: duże zbiory danych (CIFAR10 ma około 170 MB, a GitHub odrzuca pliki powyżej 100 MB)
+Zadanie_5/dane/
